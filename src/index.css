@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-amber-50: #FFFFFB;
+  --color-amber-100: #FFFDF0;
+  --color-amber-200: #FFEFA3;
+  --color-amber-300: #FFF3C4;
+  --color-amber-400: #F9E29C;
+  --color-amber-500: #D4AF37;
+  --color-amber-600: #B89025;
+  --color-amber-700: #937119;
+  --color-amber-800: #6D5111;
+  --color-amber-900: #49350A;
+
+  --color-neutral-950: #050505;
+  --color-neutral-900: #121212;
+  --color-neutral-800: #1E1E1E;
+}
+
+body {
+  margin: 0;
+  background-color: #050505;
+  color: #ffffff;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Elegant radial dotted pattern from the theme design specification */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.15;
+  background-image: radial-gradient(#ffffff 0.5px, transparent 0.5px);
+  background-size: 32px 32px;
+}
+
+/* Custom premium scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E1E1E;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}

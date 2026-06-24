@@ -1,0 +1,6 @@
+{
+  "name": "Aura Luxe Cinemas",
+  "description": "A premium, dark-themed luxury cinema booking experience featuring interactive seat selection, food ordering, offers, and membership benefits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
